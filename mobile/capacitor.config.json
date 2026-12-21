@@ -1,0 +1,17 @@
+{
+  "appId": "hk.mangahk.reader",
+  "appName": "漫港 MangaHK",
+  "webDir": "../frontend",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor",
+    "cleartext": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0d1117"
+    }
+  }
+}

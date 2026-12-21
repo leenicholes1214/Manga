@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta name="description" content="漫港 MangaHK — 香港正版日本授權漫畫閱讀與購買平台" />
+  <title>漫港 MangaHK — 香港正版日本漫畫平台</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell" data-auth-state="anonymous">
+    <header class="top-header">
+      <div class="header-inner">
+        <button type="button" class="brand-btn" id="btn-brand-home" aria-label="漫港 MangaHK 首頁">
+          <span class="brand-logo">漫港</span>
+          <span class="brand-sub">MangaHK</span>
+        </button>
+
+        <div class="header-search">
+          <input
+            type="search"
+            id="global-search-input"
+            data-testid="search-input"
+            placeholder="搜尋作品、作者、日文原名..."
+            aria-label="搜尋漫畫"
+          />
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="icon-pill" id="btn-mtr-safe" data-testid="mtr-safe-toggle" title="港鐵通勤安全模式">
+            <span class="pill-dot"></span>
+            <span id="mtr-safe-label">MTR 安全模式</span>
+          </button>
+
+          <button type="button" class="icon-pill" id="btn-lang-toggle" title="切換語言">EN</button>
+
+          <button type="button" class="icon-pill nav-desktop-only" id="btn-nav-library">書櫃</button>
+
+          <button type="button" class="icon-pill accent-pill" id="btn-nav-wallet">
+            <span id="header-wallet-label">錢包 / 代幣</span>
+          </button>
+
+          <button type="button" class="primary-btn compact-btn" id="btn-auth-trigger">登入</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content" role="main">
+      <div class="loading-state">正在載入漫港 MangaHK 正版漫畫庫...</div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">漫港 MangaHK · 香港及澳門地區正版日本授權漫畫平台</p>
+        <p class="footer-legal">
+          所有作品均獲官方正版授權（Territory: HK,MO），並嚴格遵循香港法例第390章《淫褻及不雅物品管制條例》（COIAO）分級制度。支持正版，尊重日本漫畫家創作心血。
+        </p>
+      </div>
+    </footer>
+
+    <nav class="mobile-bottom-nav" aria-label="行動版導覽列">
+      <button type="button" class="bottom-nav-item active" data-nav="home">
+        <span class="bn-icon">🏠</span>
+        <span class="bn-label" data-i18n="nav_home">首頁</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="catalog">
+        <span class="bn-icon">🔎</span>
+        <span class="bn-label" data-i18n="nav_catalog">探索</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="library">
+        <span class="bn-icon">📚</span>
+        <span class="bn-label" data-i18n="nav_library">書櫃</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-nav="wallet">
+        <span class="bn-icon">💰</span>
+        <span class="bn-label" data-i18n="nav_wallet">錢包</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Full-screen HTML5 Canvas DRM-Lite Reader Overlay -->
+  <div id="reader-overlay" class="reader-overlay hidden" role="dialog" aria-modal="true" aria-label="漫港正版閱讀器"></div>
+
+  <!-- Modal Host (Auth, Checkout, COIAO 18+ Gate, Unlock, Devices) -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Toast Host -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
