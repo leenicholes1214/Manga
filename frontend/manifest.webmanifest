@@ -1,0 +1,27 @@
+{
+  "name": "漫港 MangaHK — 香港正版日本漫畫平台",
+  "short_name": "漫港 MangaHK",
+  "description": "專為香港讀者打造的正版日本授權漫畫閱讀與購買平台，支援轉數快 FPS、PayMe、八達通及離線閱讀。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "zh-HK",
+  "categories": ["books", "entertainment", "comics"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
